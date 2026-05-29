@@ -1,0 +1,11 @@
+id,label,value,source
+1,cat,10,deviceA
+2,dog,20,deviceA
+3,cat,30,deviceB
+4,bird,25,deviceB
+5,dog,15,deviceA
+6,cat,,deviceC
+7,dog,40,deviceC
+8,cat,30,deviceA
+8,cat,30,deviceA
+9,bird,22,deviceB
