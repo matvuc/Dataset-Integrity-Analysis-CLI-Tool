@@ -2,7 +2,7 @@
 
 ## Problem Statement
 
-Machine learning and data workflows frequently fail due to poor dataset quality, including missing values, schema inconsistencies, duplicates, and corrupted data. This tool validates and analyzes datasets before they are used in downstream pipelines.
+Data workflows — whether in machine learning, business intelligence, or exploratory analysis — frequently fail due to poor dataset quality: missing values, schema inconsistencies, duplicates, and corrupted data. This tool validates and analyzes datasets before they are used in any downstream process, from model training to dashboards to ad-hoc reporting.
 
 ## What This Project Does
 
@@ -74,9 +74,16 @@ python main.py --file examples/sample_dataset.csv
 }
 ```
 
+## Use Cases
+
+- **Data analysts** — quickly audit a CSV before building reports or visualisations to catch missing values or type mismatches early
+- **ML / data engineers** — validate datasets before feeding them into training pipelines or feature stores
+- **Business intelligence** — sanity-check exported data from warehouses (Snowflake, BigQuery, etc.) before loading into BI tools
+- **Ad-hoc exploration** — get a fast statistical overview of any unfamiliar dataset without writing throwaway scripts
+
 ## Why This Project Matters
 
-This project mirrors real-world ML/data engineering workflows where dataset integrity must be validated before training or analysis.
+Poor data quality is a universal problem across roles. A data analyst wasting time debugging a broken pivot table and an ML engineer chasing a silent training failure are dealing with the same root cause — unvalidated input data. This tool gives any data practitioner a fast, structured way to assess dataset health before investing further work.
 
 ## What I Learned
 
